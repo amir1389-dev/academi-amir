@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>آکادمی ریاضی | استاد دکتر امیرحسین زاهدی</title>
+<style>
+:root{color-scheme:dark;--red:#e32636;--red2:#ff4655;--black:#101012;--panel:#19191d;--muted:#b9b9c2;--white:#fff;--page:#101012;--header:#0b0b0d;--section:#151518;--card-border:#303037;--text:#fff;--body-muted:#ddd;--table-cell:#24242a;--input-bg:#0e0e10;--solution-bg:#101013;--footer:#09090b}
+[data-theme='light']{color-scheme:light;--black:#f5f6fa;--panel:#fff;--muted:#626879;--white:#202333;--page:#f5f6fa;--header:#fff;--section:#e9edf5;--card-border:#dce1eb;--text:#202333;--body-muted:#454b5c;--table-cell:#edf0f6;--input-bg:#fff;--solution-bg:#f0f2f7;--footer:#e8ebf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--page);color:var(--text);line-height:1.9;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{background:var(--header);border-bottom:1px solid var(--card-border);position:sticky;top:0;z-index:10}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.25rem;font-weight:900}.brand span{color:var(--red2)}nav{display:flex;gap:22px;flex-wrap:wrap;color:#ddd;font-size:.92rem}nav a:hover{color:var(--red2)}[data-theme='light'] nav{color:#34394a}[data-theme='light'] .hero p,[data-theme='light'] .about{color:var(--body-muted)}[data-theme='light'] .eyebrow{color:#b51d2a}
+.hero{padding:85px 0 75px;background:radial-gradient(ellipse at 15% 20%,#64121d 0,transparent 42%),linear-gradient(135deg,var(--section),var(--header))}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:35px}.eyebrow{color:#ff8790;font-weight:bold}.hero h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.45;margin:12px 0}.hero h1 span{color:var(--red2)}.hero p{color:#ddd;max-width:680px}.btn{display:inline-block;background:var(--red);padding:12px 23px;border-radius:9px;font-weight:bold;margin:10px 8px 0 0;transition:.2s}.btn:hover{background:#ff4655;transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid #777}
+.theme-toggle{font:inherit;font-weight:bold;color:var(--text);background:var(--panel);border:1px solid var(--card-border);border-radius:9px;padding:8px 13px;cursor:pointer}.theme-toggle:hover{border-color:var(--red2)}
+.contact-card{text-align:center;max-width:680px;margin:auto}.contact-number{direction:ltr;display:inline-block;font-size:clamp(1.3rem,4vw,2rem);font-weight:900;color:var(--red2);margin:8px 0}.contact-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.teacher-card,.card,.table-wrap,.practice-box{background:var(--panel);border:1px solid var(--card-border);border-radius:18px;padding:25px;box-shadow:0 12px 35px #0005}.teacher-card{text-align:center;border-top:4px solid var(--red)}.avatar{width:90px;height:90px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,#f44,#75111c);display:grid;place-items:center;font-size:2rem;font-weight:bold}.teacher-card h2{font-size:1.15rem;margin:5px}.teacher-card p{color:var(--muted);margin:4px}
+section{padding:68px 0}.section-title{text-align:center;margin:0 0 12px;font-size:2rem}.section-lead{text-align:center;color:var(--muted);margin:0 auto 32px;max-width:720px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:22px}.card .icon{font-size:1.8rem;color:var(--red2)}.card h3{margin:8px 0}.card p{color:var(--muted);margin:0}
+.dark-section{background:var(--section)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.steps{padding:0 20px 0 0}.steps li{margin:12px 0}.steps strong{color:#ff7c86}
+.table-wrap{overflow-x:auto;padding:16px}.table-title{text-align:center;margin:0 0 12px}.times{width:100%;border-collapse:separate;border-spacing:4px;min-width:500px;direction:ltr}.times th,.times td{text-align:center;padding:9px 5px;border-radius:7px}.times th{background:#5b1720;color:#fff}.times td{background:var(--table-cell)}.times td:first-child{background:#3b171d;color:#ff9aa1;font-weight:bold}.times td:hover{background:var(--red);cursor:default}
+.practice-box{max-width:760px;margin:auto}.question{font-size:1.5rem;text-align:center;font-weight:bold;margin:8px}.answer-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:15px 0}.answer-row input{width:150px;padding:12px;border-radius:8px;border:1px solid var(--card-border);background:var(--input-bg);color:var(--text);font-size:1.1rem;text-align:center}.answer-row button{border:0;cursor:pointer;font:inherit}.feedback{text-align:center;min-height:32px;font-weight:bold}.solution{color:var(--muted);background:var(--solution-bg);padding:14px;border-radius:10px;margin-top:12px}
+.about{color:#ddd}.highlight{color:#ff8c95;font-weight:bold}footer{background:var(--footer);border-top:1px solid var(--card-border);text-align:center;padding:25px;color:var(--muted)}
+
+.login-gate{position:fixed;inset:0;z-index:1000;background:var(--page);display:grid;place-items:center;padding:22px;overflow:auto}
+.login-shell{width:min(900px,100%);margin:auto}.login-heading{text-align:center;margin-bottom:24px}.login-heading h1{margin:0 0 8px}.login-heading p{color:var(--muted);margin:0}.login-options{display:grid;grid-template-columns:1fr 1fr;gap:18px}.login-card{background:var(--panel);border:1px solid var(--card-border);border-radius:18px;padding:24px;box-shadow:0 12px 35px #0002}.login-card h2{margin:0 0 8px}.login-card p{color:var(--muted);margin:0 0 16px}.login-card label{display:block;font-weight:bold;margin:12px 0 5px}.login-card input{width:100%;padding:12px;border:1px solid var(--card-border);border-radius:9px;background:var(--input-bg);color:var(--text);font:inherit}.login-card button{width:100%;border:0;cursor:pointer;font:inherit}.login-error{min-height:28px;color:#e32636;font-weight:bold;margin-top:8px}.user-strip{background:var(--section);border-bottom:1px solid var(--card-border);padding:8px 0}.user-strip .container{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.logout-btn{border:1px solid var(--card-border);background:var(--panel);color:var(--text);padding:5px 12px;border-radius:8px;cursor:pointer;font:inherit}
+body.locked{overflow:hidden}body.locked>header,body.locked>main,body.locked>footer,body.locked>.user-strip{visibility:hidden}
+
+.student-panel{min-height:75vh;padding:55px 0}.student-heading{text-align:center;margin-bottom:28px}.student-heading h1{font-size:2rem;margin:5px}.student-lessons,.teacher-lessons{display:grid;gap:15px}.lesson-card{background:var(--panel);border:1px solid var(--card-border);border-radius:16px;padding:22px}.lesson-card h3{margin-top:0}.lesson-body{white-space:pre-wrap;line-height:2;color:var(--body-muted)}.lesson-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.lesson-actions button{font:inherit;cursor:pointer;border:0}.lesson-editor label{display:block;font-weight:bold;margin:12px 0 5px}.lesson-editor input,.lesson-editor textarea{width:100%;padding:12px;border:1px solid var(--card-border);border-radius:9px;background:var(--input-bg);color:var(--text);font:inherit}.lesson-editor textarea{resize:vertical}.empty-lessons{text-align:center;color:var(--muted);padding:30px}.teacher-manager{padding:48px 0;background:var(--section)}.teacher-manager h3{margin-top:28px}.student-listen{margin-top:14px}.role-student>header,.role-student>main,.role-student>footer{display:none!important}.role-student>#studentPanel{display:block!important}.role-teacher #teacherLessonManager{display:block!important}.role-student .user-strip{display:block}.role-teacher .user-strip{display:block}
+
+@media(max-width:650px){.login-options{grid-template-columns:1fr}.login-card{padding:18px}}
+@media(max-width:800px){.hero-grid,.two-col{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.nav{padding:12px 0;align-items:flex-start;flex-direction:column}nav{gap:12px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding:55px 0}.teacher-card{max-width:360px;margin:auto}}
+</style>
+</head>
+<body class="locked">
+
+<div class="login-gate" id="loginGate" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+ <div class="login-shell">
+  <div class="login-heading"><h1 id="loginTitle">ورود به آکادمی ریاضی</h1><p>لطفاً روش ورود خود را انتخاب کنید.</p></div>
+  <div class="login-options">
+   <form class="login-card" id="studentLogin">
+    <h2>ورود دانش‌آموز</h2><p>دانش‌آموز نام خودش را وارد کند.</p>
+    <label for="studentName">نام و نام خانوادگی دانش‌آموز</label>
+    <input id="studentName" name="studentName" type="text" autocomplete="name" maxlength="60" placeholder="مثلاً: علی رضایی" required>
+    <button class="btn" type="submit">ورود به عنوان دانش‌آموز</button>
+    <div class="login-error" id="studentError" aria-live="polite"></div>
+   </form>
+   <form class="login-card" id="teacherLogin">
+    <h2>ورود مدرس / معلم</h2><p>نام مدرس و رمز عبور را وارد کنید.</p>
+    <label for="teacherName">نام مدرس</label>
+    <input id="teacherName" name="teacherName" type="text" autocomplete="username" maxlength="80" placeholder="استاد دکتر امیرحسین زاهدی" required>
+    <label for="teacherPassword">رمز عبور</label>
+    <input id="teacherPassword" name="teacherPassword" type="password" autocomplete="current-password" placeholder="رمز عبور مدرس" required>
+    <button class="btn" type="submit">ورود به عنوان مدرس</button>
+    <div class="login-error" id="teacherError" aria-live="polite"></div>
+   </form>
+  </div>
+ </div>
+</div>
+<div class="user-strip" id="userStrip"><div class="container"><span id="welcomeUser"></span><button class="logout-btn" id="logoutButton" type="button">خروج از حساب</button></div></div>
+
+<section id="studentPanel" class="student-panel" style="display:none"><div class="container">
+ <div class="student-heading"><span class="eyebrow">پنل اختصاصی دانش‌آموز</span><h1>درس‌های من</h1><p>در این بخش فقط می‌توانی درس‌های منتشرشده را گوش بدهی.</p></div>
+ <div id="studentLessons" class="student-lessons"></div>
+ <p id="noStudentLessons" class="empty-lessons">هنوز درسی برای شما منتشر نشده است. بعداً دوباره مراجعه کنید.</p>
+ </div></section>
+<header><div class="container nav">
+  <a class="brand" href="#home">آکادمی <span>ریاضی</span></a>
+  <nav><a href="#home">خانه</a><a href="#courses">آموزش‌ها</a><a href="#table">جدول ضرب</a><a href="#practice">تمرین تعاملی</a><a href="#online">آموزش غیرحضوری</a><a href="#contact">تماس</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="تغییر پوسته">☀️ حالت روشن</button></nav>
+</div></header>
+<main>
+<section id="teacherLessonManager" class="teacher-manager" style="display:none"><div class="container">
+ <h2 class="section-title">مدیریت درس‌ها | پنل مدرس</h2><p class="section-lead">درس جدید بسازید؛ دانش‌آموزان فقط درس‌های منتشرشده را می‌بینند و می‌توانند آن‌ها را گوش بدهند.</p>
+ <div class="card lesson-editor"><label for="lessonTitle">عنوان درس</label><input id="lessonTitle" type="text" maxlength="120" placeholder="مثلاً: آموزش مفهوم ضرب"><label for="lessonText">متن درس</label><textarea id="lessonText" rows="7" maxlength="12000" placeholder="متن درس را اینجا بنویسید..."></textarea><div class="lesson-actions"><button class="btn" id="saveLesson" type="button">ذخیره و انتشار درس</button><button class="btn outline" id="clearLesson" type="button">پاک کردن فرم</button></div><p id="lessonStatus" aria-live="polite"></p></div>
+ <h3>درس‌های ثبت‌شده</h3><div id="teacherLessons" class="teacher-lessons"></div>
+ </div></section>
+<section class="hero" id="home"><div class="container hero-grid">
+ <div><div class="eyebrow">یادگیری ریاضی، قدم‌به‌قدم و لذت‌بخش</div>
+  <h1>ریاضی را <span>بفهم، تمرین کن</span> و حرفه‌ای حل مسئله شو!</h1>
+  <p>در این آکادمی، مفاهیم ریاضی را ساده و اصولی یاد می‌گیری؛ از تسلط بر جدول ضرب تا یادگیری روش‌های فکر کردن و حل مسئله.</p>
+  <a class="btn" href="#table">مشاهده جدول ضرب</a><a class="btn outline" href="#practice">شروع تمرین</a>
+ </div>
+ <aside class="teacher-card"><div class="avatar">ا</div><h2>استاد دکتر امیرحسین زاهدی</h2><p>مدرس ریاضی و حل مسئله</p><p><span class="highlight">بیش از ۴۵ سال سابقه آموزشی</span></p><p>آموزش با تأکید بر درک عمیق، تمرین و اعتمادبه‌نفس</p></aside>
+</div></section>
+
+<section id="courses"><div class="container"><h2 class="section-title">مسیر یادگیری شما</h2><p class="section-lead">از پایه شروع کنید و با تمرین منظم، مهارت ریاضی خود را تقویت کنید.</p>
+<div class="cards">
+ <article class="card"><div class="icon">＋</div><h3>تقویت پایه ریاضی</h3><p>آشنایی با چهار عمل اصلی، اعداد، الگوها و محاسبات پایه با مثال‌های روشن.</p></article>
+ <article class="card"><div class="icon">×</div><h3>جدول ضرب تا ۱۰</h3><p>یادگیری ضرب با الگوها، تکرار هدفمند و تمرین‌های کوتاه برای تثبیت مطالب.</p></article>
+ <article class="card"><div class="icon">🧠</div><h3>حل مسئله و تفکر منطقی</h3><p>یاد می‌گیری مسئله را بخوانی، داده‌ها را تشخیص بدهی، راه‌حل بسازی و پاسخ را بررسی کنی.</p></article>
+</div></div></section>
+
+<section class="dark-section"><div class="container two-col">
+ <div><h2 class="section-title" style="text-align:right">روش ساده حل مسئله</h2><p class="about">برای حل هر مسئله، عجله نکن. آن را به چند گام کوچک تقسیم کن:</p>
+ <ol class="steps"><li><strong>صورت مسئله را بخوان:</strong> دقیقاً چه چیزی خواسته شده است؟</li><li><strong>اطلاعات مهم را پیدا کن:</strong> عددها و رابطه‌های داده‌شده را مشخص کن.</li><li><strong>عملیات مناسب را انتخاب کن:</strong> جمع، تفریق، ضرب یا تقسیم؟</li><li><strong>راه‌حل را انجام بده:</strong> مرحله‌به‌مرحله محاسبه کن.</li><li><strong>پاسخ را بررسی کن:</strong> آیا جواب با صورت مسئله سازگار است؟</li></ol></div>
+ <div class="card"><h3>یک مثال کوتاه</h3><p>در هر جعبه ۶ مداد وجود دارد. اگر ۴ جعبه داشته باشیم، چند مداد داریم؟</p><p class="highlight">راه‌حل: ۶ × ۴ = ۲۴</p><p>پس در مجموع ۲۴ مداد داریم. ضرب یعنی جمع تکراری: ۶ + ۶ + ۶ + ۶ = ۲۴.</p></div>
+</div></section>
+
+<section id="table"><div class="container"><h2 class="section-title">جدول کامل ضرب از ۱ تا ۱۰</h2><p class="section-lead">برای تمرین، حاصل ضرب هر دو عدد از ۱ تا ۱۰ را در جدول پیدا کن.</p>
+<div class="table-wrap"><h3 class="table-title">جدول ضرب</h3><table class="times" aria-label="جدول ضرب یک تا ده"><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+</div></section>
+
+<section class="dark-section" id="practice"><div class="container"><h2 class="section-title">تمرین تعاملی ضرب</h2><p class="section-lead">پاسخ را وارد کن و نتیجه را همان لحظه ببین.</p>
+<div class="practice-box"><div class="question" id="question">۷ × ۸ = ؟</div><div class="answer-row"><input id="answer" type="number" inputmode="numeric" placeholder="پاسخ شما" aria-label="پاسخ تمرین"><button class="btn" onclick="checkAnswer()">بررسی پاسخ</button><button class="btn outline" onclick="newQuestion()">سؤال بعدی</button></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="solution" id="solution">راهنما: می‌توانی ضرب را به صورت جمع تکراری هم در نظر بگیری.</div></div>
+</div></section>
+
+<section id="online"><div class="container"><h2 class="section-title">آموزش غیرحضوری؛ یادگیری از هرجا</h2><p class="section-lead">با آموزش آنلاین، می‌توانی بدون نیاز به رفت‌وآمد و با برنامه‌ریزی مناسب، یادگیری را ادامه بدهی.</p>
+<div class="cards">
+ <article class="card"><div class="icon">💻</div><h3>دسترسی آسان</h3><p>کلاس‌ها از راه دور برگزار می‌شوند و امکان یادگیری در خانه یا هر مکان مناسب را فراهم می‌کنند.</p></article>
+ <article class="card"><div class="icon">🗓</div><h3>برنامه‌ریزی منعطف</h3><p>زمان مطالعه و تمرین را می‌توان متناسب با برنامه روزانه تنظیم کرد.</p></article>
+ <article class="card"><div class="icon">✍</div><h3>تمرین و بازبینی</h3><p>با حل تمرین، مرور درس‌ها و بررسی پاسخ‌ها، نقاط قوت و بخش‌های نیازمند تمرین مشخص می‌شوند.</p></article>
+</div><p class="about" style="text-align:center;margin-top:25px">برای اطلاع از شیوه ثبت‌نام، زمان‌بندی کلاس‌ها و جزئیات دوره‌ها، اطلاعات تماس و شرایط برگزاری را از مدرس دریافت کنید.</p>
+</div></section>
+<section class="dark-section" id="contact"><div class="container"><h2 class="section-title">تماس و هماهنگی کلاس‌ها</h2><p class="section-lead">برای هماهنگی زمان کلاس، ثبت‌نام و دریافت اطلاعات بیشتر تماس بگیرید.</p><div class="card contact-card"><p>شماره تماس هماهنگی</p><a class="contact-number" href="tel:09117669283">09117669283</a><div class="contact-actions"><a class="btn" href="tel:09117669283">تماس مستقیم</a><a class="btn outline" href="sms:09117669283">ارسال پیامک</a></div></div></div></section>
+</main>
+<footer><div class="container">© آکادمی ریاضی | استاد دکتر امیرحسین زاهدی</div></footer>
+<script>
+
+const loginGate=document.getElementById('loginGate');
+const teacherPass='amir1389';
+let currentRole=null;
+function enterAcademy(name,role){
+  currentRole=role;
+  document.body.classList.remove('locked','role-student','role-teacher');
+  document.body.classList.add(role==='teacher'?'role-teacher':'role-student');
+  loginGate.style.display='none';
+  document.getElementById('welcomeUser').textContent=(role==='teacher'?'مدرس: ':'دانش‌آموز: ')+name;
+  if(role==='student') renderStudentLessons();
+  try{sessionStorage.setItem('academy-session',JSON.stringify({name,role}));}catch(e){}
+}
+document.getElementById('studentLogin').addEventListener('submit',e=>{
+  e.preventDefault(); const name=document.getElementById('studentName').value.trim();
+  if(!name){document.getElementById('studentError').textContent='لطفاً نام خود را وارد کنید.';return;}
+  document.getElementById('studentError').textContent=''; enterAcademy(name,'student');
+});
+document.getElementById('teacherLogin').addEventListener('submit',e=>{
+  e.preventDefault(); const name=document.getElementById('teacherName').value.trim();
+  const pass=document.getElementById('teacherPassword').value;
+  if(!name || pass!==teacherPass){document.getElementById('teacherError').textContent='نام مدرس یا رمز عبور اشتباه است.';return;}
+  document.getElementById('teacherError').textContent=''; enterAcademy(name,'teacher');
+});
+document.getElementById('logoutButton').addEventListener('click',()=>{
+  try{sessionStorage.removeItem('academy-session');}catch(e){}
+  speechStop(); currentRole=null; document.body.classList.remove('role-student','role-teacher');
+  document.body.classList.add('locked'); loginGate.style.display='grid';
+  document.getElementById('studentName').value=''; document.getElementById('teacherName').value=''; document.getElementById('teacherPassword').value='';
+});
+try{const activeSession=JSON.parse(sessionStorage.getItem('academy-session')||'null');if(activeSession&&activeSession.name&&['student','teacher'].includes(activeSession.role))enterAcademy(activeSession.name,activeSession.role);}catch(e){}
+
+// درس‌ها در حافظه همین مرورگر ذخیره می‌شوند.
+function getLessons(){try{return JSON.parse(localStorage.getItem('academy-lessons')||'[]')}catch(e){return []}}
+function saveLessons(items){try{localStorage.setItem('academy-lessons',JSON.stringify(items));return true}catch(e){return false}}
+function speechStop(){if('speechSynthesis' in window)window.speechSynthesis.cancel()}
+function speakLesson(text){speechStop();if(!('speechSynthesis' in window)){alert('مرورگر شما قابلیت پخش گفتار را پشتیبانی نمی‌کند.');return;}const utterance=new SpeechSynthesisUtterance(text);utterance.lang='fa-IR';utterance.rate=0.88;window.speechSynthesis.speak(utterance)}
+function renderStudentLessons(){
+ const host=document.getElementById('studentLessons');host.innerHTML='';
+ const lessons=getLessons().filter(x=>x.published);
+ document.getElementById('noStudentLessons').style.display=lessons.length?'none':'block';
+ lessons.forEach(item=>{const card=document.createElement('article');card.className='lesson-card';const title=document.createElement('h3');title.textContent=item.title;const body=document.createElement('p');body.className='lesson-body';body.textContent=item.text;const actions=document.createElement('div');actions.className='lesson-actions';const play=document.createElement('button');play.className='btn student-listen';play.textContent='▶ گوش دادن به درس';play.addEventListener('click',()=>speakLesson(item.title+'. '+item.text));const stop=document.createElement('button');stop.className='btn outline';stop.textContent='■ توقف پخش';stop.addEventListener('click',speechStop);actions.append(play,stop);card.append(title,body,actions);host.append(card);});
+}
+function renderTeacherLessons(){
+ const host=document.getElementById('teacherLessons');host.innerHTML='';const lessons=getLessons();
+ if(!lessons.length){host.textContent='هنوز درسی ثبت نشده است.';return;}
+ lessons.forEach(item=>{const card=document.createElement('article');card.className='lesson-card';const title=document.createElement('h3');title.textContent=item.title;const status=document.createElement('p');status.textContent=item.published?'وضعیت: منتشرشده':'وضعیت: پیش‌نویس';const excerpt=document.createElement('p');excerpt.className='lesson-body';excerpt.textContent=item.text.slice(0,260)+(item.text.length>260?'…':'');const actions=document.createElement('div');actions.className='lesson-actions';
+ const toggle=document.createElement('button');toggle.className='btn outline';toggle.textContent=item.published?'لغو انتشار':'انتشار برای دانش‌آموز';toggle.addEventListener('click',()=>{const all=getLessons();const x=all.find(y=>y.id===item.id);if(x)x.published=!x.published;saveLessons(all);renderTeacherLessons();});
+ const edit=document.createElement('button');edit.className='btn outline';edit.textContent='ویرایش';edit.addEventListener('click',()=>{document.getElementById('lessonTitle').value=item.title;document.getElementById('lessonText').value=item.text;editingLessonId=item.id;document.getElementById('saveLesson').textContent='ثبت تغییرات درس';document.getElementById('lessonTitle').focus();});
+ const del=document.createElement('button');del.className='btn outline';del.textContent='حذف درس';del.addEventListener('click',()=>{if(confirm('این درس حذف شود؟')){saveLessons(getLessons().filter(y=>y.id!==item.id));renderTeacherLessons();}});
+ const listen=document.createElement('button');listen.className='btn outline';listen.textContent='پیش‌شنوی';listen.addEventListener('click',()=>speakLesson(item.title+'. '+item.text));actions.append(toggle,edit,del,listen);card.append(title,status,excerpt,actions);host.append(card);});
+}
+let editingLessonId=null;
+document.getElementById('saveLesson').addEventListener('click',()=>{const title=document.getElementById('lessonTitle').value.trim(),text=document.getElementById('lessonText').value.trim(),status=document.getElementById('lessonStatus');if(!title||!text){status.textContent='عنوان و متن درس را وارد کنید.';return;}const lessons=getLessons();if(editingLessonId){const item=lessons.find(x=>x.id===editingLessonId);if(item){item.title=title;item.text=text;item.published=true;}}else{lessons.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),title,text,published:true});}if(!saveLessons(lessons)){status.textContent='ذخیره‌سازی انجام نشد؛ فضای ذخیره‌سازی مرورگر را بررسی کنید.';return;}status.textContent='درس با موفقیت ذخیره و منتشر شد.';editingLessonId=null;document.getElementById('saveLesson').textContent='ذخیره و انتشار درس';document.getElementById('lessonTitle').value='';document.getElementById('lessonText').value='';renderTeacherLessons();});
+document.getElementById('clearLesson').addEventListener('click',()=>{editingLessonId=null;document.getElementById('lessonTitle').value='';document.getElementById('lessonText').value='';document.getElementById('saveLesson').textContent='ذخیره و انتشار درس';document.getElementById('lessonStatus').textContent='فرم پاک شد.';});
+renderTeacherLessons();
+
+const themeToggle=document.getElementById('themeToggle');
+function setTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  themeToggle.textContent=theme==='dark'?'☀️ حالت روشن':'🌙 حالت تیره';
+  themeToggle.setAttribute('aria-label',theme==='dark'?'فعال‌کردن حالت روشن':'فعال‌کردن حالت تیره');
+  try{localStorage.setItem('academy-theme',theme);}catch(e){}
+}
+let savedTheme='dark';
+try{savedTheme=localStorage.getItem('academy-theme')||'dark';}catch(e){}
+setTheme(savedTheme==='light'?'light':'dark');
+themeToggle.addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+
+const head=document.getElementById('tableHead'), body=document.getElementById('tableBody');
+let h='<tr><th>×</th>'; for(let i=1;i<=10;i++)h+=`<th>${i}</th>`;h+='</tr>';head.innerHTML=h;
+let rows='';for(let i=1;i<=10;i++){rows+=`<tr><td>${i}</td>`;for(let j=1;j<=10;j++)rows+=`<td>${i*j}</td>`;rows+='</tr>';}body.innerHTML=rows;
+let a=7,b=8;
+function newQuestion(){a=Math.floor(Math.random()*10)+1;b=Math.floor(Math.random()*10)+1;document.getElementById('question').textContent=`${a} × ${b} = ؟`;document.getElementById('answer').value='';document.getElementById('feedback').textContent='';document.getElementById('solution').textContent='راهنما: می‌توانی ضرب را به صورت جمع تکراری هم در نظر بگیری.';document.getElementById('answer').focus();}
+function checkAnswer(){const raw=document.getElementById('answer').value;const feedback=document.getElementById('feedback');const solution=document.getElementById('solution');if(raw===''){feedback.textContent='لطفاً پاسخ را وارد کن.';feedback.style.color='#ffbd66';return;}if(Number(raw)===a*b){feedback.textContent='آفرین! پاسخ درست است. 🌟';feedback.style.color='#72e6a1';}else{feedback.textContent='هنوز درست نیست؛ دوباره تلاش کن.';feedback.style.color='#ff8790';}solution.textContent=`راه‌حل: ${a} × ${b} یعنی ${a} بار عدد ${b}؛ حاصل برابر ${a*b} است.`;}
+document.getElementById('answer').addEventListener('keydown',e=>{if(e.key==='Enter')checkAnswer();});
+</script>
+</body></html>
